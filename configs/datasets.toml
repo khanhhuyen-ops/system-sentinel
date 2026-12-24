@@ -1,0 +1,16 @@
+[smd]
+root = "data/external/SMD"
+repository = "https://github.com/NetManAIOps/OmniAnomaly"
+commit = "7fb0e0acf89ea49908896bcc9f9e80fcfff6baf4"
+expected_machines = 28
+features = 38
+# One machine per group, lowest numeric machine index, set before reading labels.
+quick_benchmark = ["machine-1-1", "machine-2-1", "machine-3-1"]
+timeout_seconds = 60
+attempts = 3
+report = "artifacts/metrics/m1_smd_quality.json"
+
+[local]
+root = "data/raw"
+report = "artifacts/metrics/m1_local_quality.json"
+sampling_gap_factor = 1.5

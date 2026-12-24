@@ -1,3 +1,6 @@
 [collector]
 interval_seconds = 2.0
 output_dir = "data/raw"
+source_type = "sandbox_smoke_test"
+flush_every = 1
+min_free_mib = 64
